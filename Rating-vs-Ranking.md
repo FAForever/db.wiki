@@ -1,3 +1,8 @@
+# Ladder concept:
+Dev Conference #8 https://youtu.be/0q0SFU6Mt0M
+Dev Conference #9 https://youtu.be/RelvYYh4z3I
+
+# Slack Log from 2017-04-25
 https://faforever.slack.com/archives/C02T320UJ/p1493122495272543
 
 jackherer [14:14] 
