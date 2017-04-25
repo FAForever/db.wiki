@@ -1,6 +1,11 @@
 # Ladder concept:
+Dev Ccnference #7 https://youtu.be/y_Sm5-uQkHA?t=1h7m50s
+
 Dev Conference #8 https://youtu.be/0q0SFU6Mt0M
+
 Dev Conference #9 https://youtu.be/RelvYYh4z3I
+
+
 
 # Slack Log from 2017-04-25
 https://faforever.slack.com/archives/C02T320UJ/p1493122495272543
