@@ -1,5 +1,4 @@
-If you not want to use the [faf-stack](https://github.com/FAForever/faf-stack) or need to build the images by hand here the *outdated* readme.
-
+If you not want to use the [faf-stack](https://github.com/FAForever/faf-stack) or need to build the images by hand here the **outdated** readme.
 
 Get [docker](http://docker.com).
 
