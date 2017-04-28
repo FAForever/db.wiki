@@ -36,3 +36,5 @@ If you never heared of [database migration](https://www.wikiwand.com/en/Schema_m
 Our migrations can be found here: https://github.com/FAForever/db/tree/develop/migrations
 
 Name Convention: `Vxx_some-keywords.sql`
+
+A [pull request](https://github.com/FAForever/db/issues?q=is%3Apr+is%3Aclosed) typically contains one migration. The maintainer may change your filename, mostly the version.
