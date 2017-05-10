@@ -11,7 +11,7 @@ Build the container using
 
 Run using the following command. We recommend using the default values defined in [config.py](https://github.com/FAForever/server/blob/develop/server/config.py#L43), where `password`=`banana` and `db_name`=`faf_test`. The port forwarding `-p 3306:3006` is optional, but can be used to connect external tools running on your host system to the database, for instance [MySQL Workbench](https://www.mysql.com/products/workbench/).
 
-    docker run -d --name faf-db -e MYSQL_ROOT_PASSWORD=<wanted_password> -e MYSQL_DATABASE=<db_name> -p 3306:3306 faf-db
+    docker run -d --name faf-db -e MYSQL_ROOT_PASSWORD=banana -e MYSQL_DATABASE=faf -p 3306:3306 faf-db
 
 Check to see if running by looking at the container and netstat
 
@@ -24,7 +24,7 @@ Find containers IP (Container ID can be found under docker ps)
 
 Import Structure and Data
 
-    cat db-structure.sql db-data.sql | docker exec -i faf-db mysql -uroot -p<wantedpassword> <db_name>
+    cat db-structure.sql db-data.sql | docker exec -i faf-db mysql -uroot -pbanana faf
 
 Now the database should be ready to go!
 
